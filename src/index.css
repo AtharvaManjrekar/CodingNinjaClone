@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        font-family: 'Inter', system-ui, sans-serif;
+        @apply bg-white dark:bg-gray-900 text-gray-900 dark:text-white;
+    }
+}
+
+@layer components {
+    .btn-primary {
+        @apply bg-cn-orange text-white px-6 py-3 rounded-lg font-semibold hover:bg-orange-600 transition-colors duration-200;
+    }
+
+    .btn-secondary {
+        @apply bg-white text-cn-orange border-2 border-cn-orange px-6 py-3 rounded-lg font-semibold hover:bg-cn-orange hover:text-white transition-colors duration-200;
+    }
+
+    .btn-outline {
+        @apply border-2 border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-cn-orange transition-colors duration-200;
+    }
+
+    .section-padding {
+        @apply px-4 sm:px-6 lg:px-8;
+    }
+
+    .container-max {
+        @apply max-w-7xl mx-auto;
+    }
+
+    .gradient-bg {
+        background: linear-gradient(135deg, #FF6B35 0%, #FF8C42 100%);
+    }
+
+    .text-gradient {
+        background: linear-gradient(135deg, #FF6B35 0%, #FF8C42 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+}
